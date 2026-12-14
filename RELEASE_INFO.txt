@@ -1,0 +1,5 @@
+# v1.0.0 — RIMAN RESEARCH: Clinical & Microclimate Evaluation of INCELLDERM Snow Enzyme Cleanser EX Price Sensitivity and Ritual Conversion in Canada
+
+- Portal detail: https://www.riman.win/www/en/reports/detail/ca-incellderm-snow-enzyme-cleanser-ex-price-conversion-study.html
+- Theme hub: https://www.riman.win/www/en/reports/hub/growth.html
+- Dual DOIs: Kaggle 10.34740/kaggle/dsv/22383536 · Hugging Face 10.57967/hf/11688
