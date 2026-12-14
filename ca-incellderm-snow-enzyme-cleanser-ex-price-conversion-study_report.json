@@ -868,5 +868,9 @@
       ],
       "conclusion": "Cette étude confirme que, bien que le INCELLDERM Snow Enzyme Cleanser EX excelle dans l'adaptation microclimatique et la douceur sensorielle, son succès commercial au Canada est entravé par une déconnexion entre l'équité perçue du prix et la valeur du brevet, aggravée par des barrières élevées à l'adoption du rituel. Le comportement dominant de benchmarking K-beauty exige un passage du marketing générique à l'éducation basée sur des preuves concernant l'efficacité du Propolis Biosome-Pro. En privilégiant les modèles d'abonnement, en simplifiant la complexité de la routine et en ciblant les segments aisés/professionnels avec des données cliniques, RIMAN peut élever le NPS et favoriser une conversion durable de l'essai à la fidélité complète du rituel sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
